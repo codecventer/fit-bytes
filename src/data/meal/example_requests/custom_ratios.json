@@ -1,0 +1,19 @@
+{
+  "user_email": "user@example.com",
+  "user_password": "password123",
+  "meals_per_day": 3,
+  "meals_for_days": 3,
+  "activity_level": "Lightly Active",
+  "nutritional_goal": "Fat Loss",
+  "dietary_restrictions": ["Peanuts", "Tree Nuts"],
+  "meal_time_preference": "Dinner",
+  "custom_macronutrient_ratios": {
+    "total_calories": 1800,
+    "protein_ratio": 0.35,
+    "carbohydrate_ratio": 0.35,
+    "fat_ratio": 0.25,
+    "fiber_ratio": 0.03,
+    "sugar_ratio": 0.15,
+    "sodium_ratio": 0.02
+  }
+}

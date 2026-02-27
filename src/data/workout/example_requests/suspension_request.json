@@ -1,0 +1,12 @@
+{
+  "user_email": "user@example.com",
+  "user_password": "password123",
+  "workout_types": ["Suspension"],
+  "equipment_available": ["TRX Suspension Trainer"],
+  "muscle_groups": ["Full Body", "Core", "Upper Body"],
+  "number_of_exercises": 8,
+  "number_of_workouts": 1,
+  "include_supersets": true,
+  "fitness_goal": "Functional Strength",
+  "order_by": "Muscle Group"
+}

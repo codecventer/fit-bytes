@@ -1,0 +1,850 @@
+{
+  "exercises": [
+    {
+      "name": "Push-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Chest", "Triceps", "Shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Push-up Bars", "Parallettes", "BOSU Ball"],
+      "movement": "Start in plank position with hands shoulder-width apart, lower body until chest nearly touches ground, then push back up."
+    },
+    {
+      "name": "Pull-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Back", "Biceps"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Pull-up Bar", "Gymnastic Rings", "TRX Suspension Trainer"],
+      "movement": "Start hanging from bar with palms facing away, pull body up until chin is over bar, then lower back down."
+    },
+    {
+      "name": "Squat",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Hamstrings", "Glutes"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing with feet shoulder-width apart, squat down until thighs are parallel to ground, then stand back up."
+    },
+    {
+      "name": "Lunges",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Hamstrings", "Glutes"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing, step forward with one leg and lower body until both knees are bent at 90 degrees, then return to start."
+    },
+    {
+      "name": "Plank",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None", "BOSU Ball"],
+      "movement": "Start in push-up position with forearms on ground, maintain straight body line from head to heels while engaging core."
+    },
+    {
+      "name": "Dips",
+      "type": "bodyweight",
+      "muscle_groups": ["Triceps", "Chest", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Parallel Bars", "Dip Station", "Rings"],
+      "movement": "Start with arms straight on parallel bars, lower body by bending elbows, then push back up to start position."
+    },
+    {
+      "name": "Burpees",
+      "type": "bodyweight",
+      "muscle_groups": ["Full Body"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing, drop into squat, kick feet back into plank, perform push-up, jump feet forward, and explode upward with arms overhead."
+    },
+    {
+      "name": "Wall Sit",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Glutes", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start sitting with legs extended in front of you, lean back against the wall with your body forming a straight line from head to heels."
+    },
+    {
+      "name": "Leg Raise",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None", "Dip Station"],
+      "movement": "Start lying on back, raise legs straight up towards ceiling, then lower them back down without touching ground."
+    },
+    {
+      "name": "Calf Raise",
+      "type": "bodyweight",
+      "muscle_groups": ["Calves"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None", "Step Platform"],
+      "movement": "Stand on the edge of a step or platform with heels hanging over the edge, then lift heels up towards buttocks, then lower back down."
+    },
+    {
+      "name": "Superman",
+      "type": "bodyweight",
+      "muscle_groups": ["Lower Back", "Glutes"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start lying face down, lift arms and legs off ground while engaging back muscles, then lower back down."
+    },
+    {
+      "name": "Mountain Climber",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "Shoulders", "Legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in plank position, alternate bringing knees towards chest in a running motion while maintaining plank position."
+    },
+    {
+      "name": "Handstand Push-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Shoulders", "Triceps", "Upper Chest", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Wall", "Parallettes"],
+      "movement": "Start in handstand position, lower body until chest nearly touches ground, then push back up."
+    },
+    {
+      "name": "Glute Bridge",
+      "type": "bodyweight",
+      "muscle_groups": ["Glutes", "Hamstrings", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start lying on back with knees bent, lift hips up towards ceiling while squeezing glutes, then lower back down."
+    },
+    {
+      "name": "Pistol Squat",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Hamstrings", "Glutes", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None", "Chair"],
+      "movement": "Start standing on one leg with other leg extended forward, squat down on standing leg while keeping extended leg off ground, then stand back up."
+    },
+    {
+      "name": "Archer Push-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Chest", "Triceps", "Shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None", "Parallettes"],
+      "movement": "Start in push-up position with hands close together, lower body until chest nearly touches ground, then push back up."
+    },
+    {
+      "name": "Clapping Push-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Chest", "Triceps", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in push-up position with hands close together, lower body until chest nearly touches ground, then push back up."
+    },
+    {
+      "name": "Wall Handstand",
+      "type": "bodyweight",
+      "muscle_groups": ["Shoulders", "Abdominals", "Arms"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Wall"],
+      "movement": "Start in handstand position, maintain balance and core engagement."
+    },
+    {
+      "name": "V-Ups",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start lying on back with knees bent, lift shoulders off ground while engaging core, then lower back down."
+    },
+    {
+      "name": "Side Plank",
+      "type": "bodyweight",
+      "muscle_groups": ["Obliques", "Abdominals", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start lying on side, prop up on forearm and lift hips off ground, maintaining straight body line from head to feet."
+    },
+    {
+      "name": "Dragon Flag",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Bench", "Pull-up Bar"],
+      "movement": "Start in plank position, bring one leg up towards chest while maintaining plank position."
+    },
+    {
+      "name": "Box Jump",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Hamstrings", "Glutes", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Box", "Bench"],
+      "movement": "Start standing, jump feet forward into box, then land softly back into squat position."
+    },
+    {
+      "name": "Reverse Crunch",
+      "type": "bodyweight",
+      "muscle_groups": ["Lower Abs"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start lying on back with knees bent, lift shoulders off ground while engaging core, then lower back down."
+    },
+    {
+      "name": "Hip Thrust",
+      "type": "bodyweight",
+      "muscle_groups": ["Glutes", "Hamstrings"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Bench"],
+      "movement": "Start lying on back with knees bent, lift hips up towards ceiling while squeezing glutes, then lower back down."
+    },
+    {
+      "name": "Bear Crawl",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "Shoulders", "Legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start on hands and knees, lift knees slightly off ground and crawl forward while maintaining core stability."
+    },
+    {
+      "name": "Crab Walk",
+      "type": "bodyweight",
+      "muscle_groups": ["Triceps", "Shoulders", "Abdominals", "Legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start on hands and knees, lift one arm and one leg off ground while maintaining balance, then return to start and switch sides."
+    },
+    {
+      "name": "L-Sit",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "Triceps", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Parallettes", "Dip Bars"],
+      "movement": "Start in downward dog position, lower body until chest nearly touches ground, then push back up to start."
+    },
+    {
+      "name": "Jump Squat",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Glutes", "Hamstrings", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing, squat down, then explosively jump upward, landing softly back into squat position."
+    },
+    {
+      "name": "Sissy Squat",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Abdominals"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["Wall", "Support Bar"],
+      "movement": "Start standing with feet shoulder-width apart, squat down until thighs are parallel to ground, then stand back up."
+    },
+    {
+      "name": "Superman Hold",
+      "type": "bodyweight",
+      "muscle_groups": ["Lower Back", "Glutes", "Hamstrings"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start lying face down, lift arms and legs off ground while engaging back muscles, then lower back down."
+    },
+    {
+      "name": "Side Leg Raise",
+      "type": "bodyweight",
+      "muscle_groups": ["Obliques", "Hip Abductors"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start lying on back with knees bent, lift one leg straight up towards ceiling, then lower back down."
+    },
+    {
+      "name": "Hollow Body Hold",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start lying on back with knees bent, lift shoulders off ground while engaging core, then lower back down."
+    },
+    {
+      "name": "Spiderman Push-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Chest", "Triceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in push-up position with hands close together, lower body until chest nearly touches ground, then push back up."
+    },
+    {
+      "name": "Copenhagen Plank",
+      "type": "bodyweight",
+      "muscle_groups": ["Obliques", "Adductors", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Bench"],
+      "movement": "Start in forearm plank, maintain straight body line from head to heels while engaging core."
+    },
+    {
+      "name": "Bulgarian Split Squat",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Hamstrings", "Glutes"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Bench", "Step"],
+      "movement": "Start standing with feet shoulder-width apart, squat down on one leg while keeping other leg extended forward, then stand back up."
+    },
+    {
+      "name": "Elevated Pike Push-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Shoulders", "Triceps", "Upper Chest"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Bench", "Step"],
+      "movement": "Start in downward dog position, lower head towards ground by bending elbows, then push back up to start."
+    },
+    {
+      "name": "Seated Leg Tucks",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "Hip Flexors"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None", "Bench"],
+      "movement": "Start sitting with legs extended in front of you, tuck knees towards chest, then straighten legs back out."
+    },
+    {
+      "name": "Prisoner Squat",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Hamstrings", "Glutes", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing with feet shoulder-width apart, squat down until thighs are parallel to ground, then stand back up."
+    },
+    {
+      "name": "Star Jump",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Calves", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing, jump feet forward while raising arms overhead, then land softly back into squat position."
+    },
+    {
+      "name": "Wall Walk",
+      "type": "bodyweight",
+      "muscle_groups": ["Shoulders", "Abdominals", "Arms"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Wall"],
+      "movement": "Start in handstand position, walk feet up the wall while maintaining balance and core engagement."
+    },
+    {
+      "name": "Side Shuffle",
+      "type": "bodyweight",
+      "muscle_groups": ["Legs", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing with feet shoulder-width apart, shuffle feet sideways while maintaining balance and core engagement."
+    },
+    {
+      "name": "Skater Jump",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Glutes", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing, jump feet forward while raising arms overhead, then land softly back into squat position."
+    },
+    {
+      "name": "Frog Jump",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Glutes", "Calves", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing, jump feet forward while raising arms overhead, then land softly back into squat position."
+    },
+    {
+      "name": "Reverse Plank",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "Glutes", "Hamstrings"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in plank position, lower body until chest nearly touches ground, then push back up to start."
+    },
+    {
+      "name": "Jumping Lunge",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Glutes", "Hamstrings", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing, jump feet forward into lunge position, then land softly back into squat position."
+    },
+    {
+      "name": "Planche Lean",
+      "type": "bodyweight",
+      "muscle_groups": ["Shoulders", "Abdominals", "Wrists"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None", "Parallettes"],
+      "movement": "Start in forearm plank, lower body until chest nearly touches ground, then push back up to start."
+    },
+    {
+      "name": "Triceps Dip on Floor",
+      "type": "bodyweight",
+      "muscle_groups": ["Triceps", "Shoulders"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start in push-up position with hands close together, lower body until chest nearly touches ground, then push back up."
+    },
+    {
+      "name": "Seated Pike Hold",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "Hip Flexors"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start in downward dog position, maintain straight body line from head to heels while engaging core."
+    },
+    {
+      "name": "Sphinx Push-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Triceps", "Shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in push-up position with hands close together, lower body until chest nearly touches ground, then push back up."
+    },
+    {
+      "name": "Hindu Push-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Chest", "Shoulders", "Triceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in push-up position with hands close together, lower body until chest nearly touches ground, then push back up."
+    },
+    {
+      "name": "Diamond Push-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Triceps", "Chest", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in push-up position with hands close together forming diamond shape, lower body until chest nearly touches hands, then push back up."
+    },
+    {
+      "name": "Step-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Glutes", "Hamstrings"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Step", "Bench"],
+      "movement": "Start standing with feet shoulder-width apart, step up onto bench while maintaining balance and core engagement."
+    },
+    {
+      "name": "Curtsy Lunge",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Glutes", "Hamstrings"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing with feet shoulder-width apart, step forward into lunge position with one leg, then return to start."
+    },
+    {
+      "name": "Knee Tuck Jump",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Glutes", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing, jump feet forward while bringing knees towards chest, then land softly back into squat position."
+    },
+    {
+      "name": "Broad Jump",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Hamstrings", "Glutes", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing, jump feet forward while raising arms overhead, then land softly back into squat position."
+    },
+    {
+      "name": "Plank Walkout",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "Shoulders", "Arms"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in forearm plank, walk feet forward into plank position, then push back up to start."
+    },
+    {
+      "name": "Superman Push-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Chest", "Triceps", "Shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in push-up position with hands close together, lower body until chest nearly touches ground, then push back up."
+    },
+    {
+      "name": "Single-Leg Glute Bridge",
+      "type": "bodyweight",
+      "muscle_groups": ["Glutes", "Hamstrings"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start lying on back with knees bent, lift hips up towards ceiling while squeezing glutes, then lower back down."
+    },
+    {
+      "name": "Toe Touches",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start lying on back with knees bent, touch toes with hands, then lower back down."
+    },
+    {
+      "name": "Caterpillar Walk",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "Shoulders", "Legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start on hands and knees, lift one arm and one leg off ground while maintaining balance, then return to start and switch sides."
+    },
+    {
+      "name": "Tuck Planche",
+      "type": "bodyweight",
+      "muscle_groups": ["Shoulders", "Abdominals", "Triceps"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None", "Parallettes"],
+      "movement": "Start in forearm plank, lower body until chest nearly touches ground, then push back up to start."
+    },
+    {
+      "name": "Dead Bug",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start lying on back with knees bent, lift arms and legs off ground while engaging core, then lower back down."
+    },
+    {
+      "name": "Butterfly Sit-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start lying on back with knees bent, lift shoulders off ground while engaging core, then lower back down."
+    },
+    {
+      "name": "Wrist Curl Push-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Forearms", "Wrists"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start in push-up position with hands close together, lower body until chest nearly touches ground, then push back up."
+    },
+    {
+      "name": "Sled Push (Bodyweight)",
+      "type": "bodyweight",
+      "muscle_groups": ["Legs", "Glutes", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None", "Grass or Smooth Surface"],
+      "movement": "Start standing with feet shoulder-width apart, squat down until thighs are parallel to ground, then stand back up."
+    },
+    {
+      "name": "Donkey Kick",
+      "type": "bodyweight",
+      "muscle_groups": ["Glutes", "Abdominals"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start lying on back with knees bent, lift hips up towards ceiling while squeezing glutes, then lower back down."
+    },
+    {
+      "name": "Arm Circles",
+      "type": "bodyweight",
+      "muscle_groups": ["Shoulders"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start standing with arms at sides, rotate arms in circles forward and backward while maintaining balance."
+    },
+    {
+      "name": "Wall Handstand Hold",
+      "type": "bodyweight",
+      "muscle_groups": ["Shoulders", "Abdominals", "Arms"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Wall"],
+      "movement": "Start in handstand position, maintain balance and core engagement."
+    },
+    {
+      "name": "Bent-Knee Sit-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Start lying on back with knees bent, lift shoulders off ground while engaging core, then lower back down."
+    },
+    {
+      "name": "Mountain Climber Twist",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "Shoulders", "Legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in plank position, twist torso from side to side while maintaining plank position."
+    },
+    {
+      "name": "Side Plank Reach Through",
+      "type": "bodyweight",
+      "muscle_groups": ["Obliques", "Abdominals", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in side plank, reach arm forward towards ceiling, then return to start."
+    },
+    {
+      "name": "Fingertip Push-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Forearms", "Chest", "Triceps"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in push-up position with hands close together, lower body until chest nearly touches ground, then push back up."
+    },
+    {
+      "name": "Seated Wall Angel",
+      "type": "bodyweight",
+      "muscle_groups": ["Shoulders", "Upper Back"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["Wall"],
+      "movement": "Start sitting with back against wall, lift arms overhead while maintaining balance."
+    },
+    {
+      "name": "Pistol Squat to Bench",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Glutes", "Hamstrings"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Bench", "Step"],
+      "movement": "Start standing on one leg with other leg extended forward, squat down on standing leg while keeping extended leg off ground, then stand back up."
+    },
+    {
+      "name": "Reverse Nordic Curl",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Hip Flexors"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing with feet shoulder-width apart, curl toes under feet while keeping heels off ground, then straighten legs back out."
+    },
+    {
+      "name": "Quadruped Shoulder Tap",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in plank position, tap opposite shoulder with opposite hand while maintaining plank position."
+    },
+    {
+      "name": "Deep Squat Hold",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Glutes", "Hip Flexors"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing with feet shoulder-width apart, squat down until thighs are parallel to ground, then hold position."
+    },
+    {
+      "name": "L-Sit Hold",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "Hip Flexors", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Parallettes", "Floor"],
+      "movement": "Start in downward dog position, lower body until chest nearly touches ground, then push back up to start."
+    },
+    {
+      "name": "Reverse Table Bridge",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "Glutes", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start lying on back with knees bent, lift hips up towards ceiling while squeezing glutes, then lower back down."
+    },
+    {
+      "name": "Wall Push-Up",
+      "type": "bodyweight",
+      "muscle_groups": ["Chest", "Triceps", "Shoulders"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["Wall"],
+      "movement": "Start in push-up position with hands shoulder-width apart, lower body until chest nearly touches ground, then push back up."
+    },
+    {
+      "name": "Lunge Pulse",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Glutes"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing with feet shoulder-width apart, squat down until thighs are parallel to ground, then stand back up."
+    },
+    {
+      "name": "Heel Elevated Squat",
+      "type": "bodyweight",
+      "muscle_groups": ["Quadriceps", "Glutes", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Plate", "Step"],
+      "movement": "Start standing with feet shoulder-width apart, squat down until thighs are parallel to ground, then stand back up."
+    },
+    {
+      "name": "Ab Wheel Rollout",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "shoulders", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["ab wheel"],
+      "movement": "Start lying on back with feet flat on ground, roll ab wheel out towards feet while engaging core."
+    },
+    {
+      "name": "TRX Row",
+      "type": "bodyweight",
+      "muscle_groups": ["back", "biceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["trx suspension trainer"],
+      "movement": "Start standing with feet shoulder-width apart, pull ab wheel towards chest while maintaining plank position."
+    },
+    {
+      "name": "TRX Push-up",
+      "type": "bodyweight",
+      "muscle_groups": ["chest", "shoulders", "triceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["trx suspension trainer"],
+      "movement": "Start standing with feet shoulder-width apart, push body up from plank position, then lower back down."
+    },
+    {
+      "name": "TRX Bicep Curl",
+      "type": "bodyweight",
+      "muscle_groups": ["biceps"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["trx suspension trainer"],
+      "movement": "Start standing with feet shoulder-width apart, curl bicep towards chest while maintaining plank position."
+    },
+    {
+      "name": "TRX Pike",
+      "type": "bodyweight",
+      "muscle_groups": ["shoulders", "Abdominals", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["trx suspension trainer"],
+      "movement": "Start standing with feet shoulder-width apart, lift arms overhead while maintaining plank position."
+    },
+    {
+      "name": "Slider Mountain Climbers",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "shoulders", "chest", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sliders"],
+      "movement": "Start in plank position, alternate bringing knees towards chest in a running motion while maintaining plank position."
+    },
+    {
+      "name": "BOSU Push-up",
+      "type": "bodyweight",
+      "muscle_groups": ["chest", "shoulders", "triceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["bosu ball"],
+      "movement": "Start in push-up position with hands close together, lower body until chest nearly touches ground, then push back up."
+    },
+    {
+      "name": "BOSU Plank",
+      "type": "bodyweight",
+      "muscle_groups": ["Abdominals", "shoulders", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["bosu ball"],
+      "movement": "Start in forearm plank, maintain straight body line from head to heels while engaging core."
+    },
+    {
+      "name": "Resistance Band Pull-apart",
+      "type": "bodyweight",
+      "muscle_groups": ["back", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["resistance bands"],
+      "movement": "Start standing with feet shoulder-width apart, pull resistance bands apart while maintaining plank position."
+    },
+    {
+      "name": "Resistance Band Squat",
+      "type": "bodyweight",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["resistance bands"],
+      "movement": "Start standing with feet shoulder-width apart, squat down until thighs are parallel to ground, then stand back up."
+    },
+    {
+      "name": "Calisthenics Frame Dips",
+      "type": "bodyweight",
+      "muscle_groups": ["triceps", "chest", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["calisthenics frame"],
+      "movement": "Start in push-up position with hands close together, lower body until chest nearly touches ground, then push back up."
+    },
+    {
+      "name": "Rope Climb",
+      "type": "bodyweight",
+      "muscle_groups": ["back", "arms", "Abdominals", "grip"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["rope climbing system"],
+      "movement": "Start hanging from bar with palms facing away, pull body up while maintaining grip on rope, then lower back down."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "exercises": [
+    {
+      "name": "Battle Rope Waves",
+      "type": "bootcamp",
+      "muscle_groups": ["Shoulders", "Arms", "Core"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Battle Ropes"],
+      "movement": "Hold rope ends and create alternating waves by moving arms up and down in a quick, powerful motion."
+    },
+    {
+      "name": "Kettlebell Swings",
+      "type": "bootcamp",
+      "muscle_groups": ["Glutes", "Hamstrings", "Shoulders", "Core"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Kettlebells"],
+      "movement": "Start with kettlebell between legs, hinge at hips and swing kettlebell forward and up to shoulder height using hip drive."
+    },
+    {
+      "name": "Medicine Ball Slams",
+      "type": "bootcamp",
+      "muscle_groups": ["Full Body", "Core"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Medicine Ball"],
+      "movement": "Start with ball overhead, slam it forcefully to ground while squatting, catch on bounce and repeat."
+    },
+    {
+      "name": "Box Jumps",
+      "type": "bootcamp",
+      "muscle_groups": ["Quadriceps", "Glutes", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Plyo Box"],
+      "movement": "Start standing in front of box, squat down and explosively jump onto box, landing softly with both feet."
+    },
+    {
+      "name": "TRX Rows",
+      "type": "bootcamp",
+      "muscle_groups": ["Back", "Biceps", "Core"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"],
+      "movement": "Start with arms extended, lean back and pull body up towards handles while maintaining straight body line."
+    },
+    {
+      "name": "Sandbag Shoulder Press",
+      "type": "bootcamp",
+      "muscle_groups": ["Shoulders", "Triceps", "Core"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Sandbag"],
+      "movement": "Start with sandbag at shoulder level, press it overhead while maintaining core stability, then lower back down."
+    },
+    {
+      "name": "Sled Push",
+      "type": "bootcamp",
+      "muscle_groups": ["Quadriceps", "Glutes", "Shoulders", "Core"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Resistance Sled"],
+      "movement": "Push sled forward using leg drive and upper body strength, maintaining proper posture and form."
+    },
+    {
+      "name": "Dumbbell Thrusters",
+      "type": "bootcamp",
+      "muscle_groups": ["Full Body"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Dumbbells"],
+      "movement": "Start with dumbbells at shoulders, squat down, then explosively stand up while pressing dumbbells overhead."
+    },
+    {
+      "name": "Resistance Band Squats",
+      "type": "bootcamp",
+      "muscle_groups": ["Quadriceps", "Glutes", "Hamstrings"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Resistance Bands"],
+      "movement": "Stand on band with feet shoulder-width apart, hold handles at shoulders, then squat down and up against resistance."
+    },
+    {
+      "name": "Agility Ladder Drills",
+      "type": "bootcamp",
+      "muscle_groups": ["Calves", "Quadriceps", "Core"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Agility Ladder"],
+      "movement": "Move through ladder rungs using various footwork patterns, maintaining quick feet and proper form."
+    },
+    {
+      "name": "Step-Up with Dumbbells",
+      "type": "bootcamp",
+      "muscle_groups": ["Quadriceps", "Glutes", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Step Platform", "Dumbbells"],
+      "movement": "Step up onto platform with one foot while holding dumbbells, bring other foot up, then step back down."
+    },
+    {
+      "name": "BOSU Ball Squats",
+      "type": "bootcamp",
+      "muscle_groups": ["Quadriceps", "Glutes", "Core"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["BOSU Ball"],
+      "movement": "Stand on BOSU ball dome side down, perform squat while maintaining balance and core stability."
+    },
+    {
+      "name": "Sliding Mountain Climbers",
+      "type": "bootcamp",
+      "muscle_groups": ["Core", "Shoulders", "Hip Flexors"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Sliders / Core Gliders"],
+      "movement": "Start in plank position with feet on sliders, alternate bringing knees towards chest in a sliding motion."
+    },
+    {
+      "name": "Wall Ball Shots",
+      "type": "bootcamp",
+      "muscle_groups": ["Full Body"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Wall Ball", "Wall"],
+      "movement": "Start in squat position with ball at chest, squat down then explosively stand up while throwing ball to target on wall."
+    },
+    {
+      "name": "Kettlebell Turkish Get-Up",
+      "type": "bootcamp",
+      "muscle_groups": ["Full Body", "Core"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Kettlebells"],
+      "movement": "Start lying on back with kettlebell overhead, then stand up through various positions while maintaining weight position."
+    }
+  ]
+}

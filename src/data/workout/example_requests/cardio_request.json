@@ -1,0 +1,24 @@
+{
+  "user_email": "user@example.com",
+  "user_password": "password123",
+  "workout_types": ["Cardio"],
+  "equipment_available": [
+    "Treadmill",
+    "Stationary Bike",
+    "Elliptical Machine",
+    "Rowing Machine",
+    "StairMaster",
+    "Jump Rope",
+    "Agility Ladder",
+    "Cones",
+    "Resistance Bands",
+    "Plyo Box"
+  ],
+  "muscle_groups": ["Cardiovascular", "Legs", "Core"],
+  "number_of_exercises": 8,
+  "number_of_workouts": 1,
+  "include_supersets": false,
+  "fitness_goal": "Fat Loss",
+  "laps": 3,
+  "order_by": "Random"
+}

@@ -1,0 +1,139 @@
+{
+  "exercises": [
+    {
+      "name": "Step Touch",
+      "type": "aerobic",
+      "muscle_groups": ["Quadriceps", "Calves", "Glutes"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Step to the side with one foot and bring the other foot to meet it, alternating sides in a smooth motion."
+    },
+    {
+      "name": "Grapevine",
+      "type": "aerobic",
+      "muscle_groups": ["Quadriceps", "Calves", "Glutes", "Hip Abductors"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Step to the side with one foot, cross the other foot behind, step to the side again, and cross the other foot in front."
+    },
+    {
+      "name": "Step Up",
+      "type": "aerobic",
+      "muscle_groups": ["Quadriceps", "Glutes", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Step Platform"],
+      "movement": "Step up onto a platform with one foot, bring the other foot up to meet it, then step back down alternating lead foot."
+    },
+    {
+      "name": "Jumping Jacks",
+      "type": "aerobic",
+      "muscle_groups": ["Full Body"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start with feet together and arms at sides, then jump feet apart while raising arms overhead, returning to start position."
+    },
+    {
+      "name": "High Knees",
+      "type": "aerobic",
+      "muscle_groups": ["Quadriceps", "Hip Flexors", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Run in place while lifting knees high towards chest, alternating legs in a quick, rhythmic motion."
+    },
+    {
+      "name": "Butt Kicks",
+      "type": "aerobic",
+      "muscle_groups": ["Hamstrings", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Run in place while kicking heels up towards glutes, alternating legs in a quick, rhythmic motion."
+    },
+    {
+      "name": "Aerobic March",
+      "type": "aerobic",
+      "muscle_groups": ["Quadriceps", "Hip Flexors", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "March in place with high knee lifts, maintaining an upright posture and engaging core muscles."
+    },
+    {
+      "name": "Step Kick",
+      "type": "aerobic",
+      "muscle_groups": ["Quadriceps", "Hip Flexors", "Glutes"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Step Platform"],
+      "movement": "Step up onto platform with one foot, then kick the opposite leg forward while maintaining balance."
+    },
+    {
+      "name": "V-Step",
+      "type": "aerobic",
+      "muscle_groups": ["Quadriceps", "Glutes", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Step Platform"],
+      "movement": "Step up onto platform with one foot, then the other, forming a V shape, then step back down in reverse order."
+    },
+    {
+      "name": "Aerobic Box Step",
+      "type": "aerobic",
+      "muscle_groups": ["Quadriceps", "Glutes", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Step Platform"],
+      "movement": "Step up onto platform with one foot, bring other foot up, then step down with first foot, followed by second foot."
+    },
+    {
+      "name": "Aerobic Squat",
+      "type": "aerobic",
+      "muscle_groups": ["Quadriceps", "Glutes", "Hamstrings"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Lower into a squat position with feet shoulder-width apart, then return to standing position in a continuous motion."
+    },
+    {
+      "name": "Aerobic Lunge",
+      "type": "aerobic",
+      "muscle_groups": ["Quadriceps", "Glutes", "Hamstrings"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Step forward into a lunge position, then return to standing, alternating legs in a continuous motion."
+    },
+    {
+      "name": "Aerobic Arm Circles",
+      "type": "aerobic",
+      "muscle_groups": ["Shoulders", "Upper Back"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["None"],
+      "movement": "Extend arms out to sides and make circular motions with hands, alternating between forward and backward directions."
+    },
+    {
+      "name": "Aerobic Side Step",
+      "type": "aerobic",
+      "muscle_groups": ["Quadriceps", "Hip Abductors", "Glutes"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Step to the side with one foot, bring other foot to meet it, then repeat in opposite direction."
+    },
+    {
+      "name": "Aerobic Knee Lift",
+      "type": "aerobic",
+      "muscle_groups": ["Hip Flexors", "Quadriceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Stand in place and lift knees alternately towards chest while maintaining an upright posture."
+    }
+  ]
+}

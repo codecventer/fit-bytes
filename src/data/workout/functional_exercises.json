@@ -1,0 +1,535 @@
+{
+  "exercises": [
+    {
+      "name": "Farmer's Carry",
+      "type": "functional",
+      "muscle_groups": ["forearms", "Abdominals", "shoulders", "grip"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["dumbbells", "kettlebells"],
+      "movement": "Hold weights at sides and walk forward while maintaining upright posture and engaged core."
+    },
+    {
+      "name": "Turkish Get-up",
+      "type": "functional",
+      "muscle_groups": ["shoulders", "Abdominals", "legs", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"],
+      "movement": "Start lying on back with kettlebell overhead, then stand up through various positions while maintaining weight position."
+    },
+    {
+      "name": "Medicine Ball Slam",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "shoulders", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball"],
+      "movement": "Start with ball overhead, slam it forcefully to ground while squatting, catch on bounce and repeat."
+    },
+    {
+      "name": "Kettlebell Swing",
+      "type": "functional",
+      "muscle_groups": ["hamstrings", "glutes", "Abdominals", "shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"],
+      "movement": "Start with kettlebell between legs, hinge at hips and swing kettlebell forward and up to shoulder height using hip drive."
+    },
+    {
+      "name": "Box Step-up",
+      "type": "functional",
+      "muscle_groups": ["quadriceps", "glutes", "hamstrings", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["box", "dumbbells"],
+      "movement": "Push up onto box using leg drive and upper body strength, maintaining proper posture and form."
+    },
+    {
+      "name": "Medicine Ball Rotational Throw",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "shoulders", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball", "wall"],
+      "movement": "Start in squat position with ball at chest, squat down then explosively stand up while throwing ball to target on wall."
+    },
+    {
+      "name": "Sandbag Carry",
+      "type": "functional",
+      "muscle_groups": ["forearms", "Abdominals", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sandbag"],
+      "movement": "Hold sandbag in various positions and walk forward while maintaining upright posture and engaged core."
+    },
+    {
+      "name": "Battle Ropes",
+      "type": "functional",
+      "muscle_groups": ["shoulders", "Abdominals", "arms", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["battle ropes"],
+      "movement": "Hold rope ends and create powerful waves by moving arms in various patterns while maintaining core stability."
+    },
+    {
+      "name": "Sled Push",
+      "type": "functional",
+      "muscle_groups": ["legs", "Abdominals", "shoulders", "chest"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sled"],
+      "movement": "Push sled forward using leg drive and upper body strength, maintaining proper posture and form."
+    },
+    {
+      "name": "Medicine Ball Overhead Throw",
+      "type": "functional",
+      "muscle_groups": ["shoulders", "Abdominals", "legs", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball", "wall"],
+      "movement": "Start in squat position with ball at chest, squat down then explosively stand up while throwing ball to target on wall."
+    },
+    {
+      "name": "Bear Crawl",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "shoulders", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start on back with hands and feet, crawl forward using arm and leg drive."
+    },
+    {
+      "name": "Crawling Lunge",
+      "type": "functional",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start in a squat position, lunge forward with one leg, then return to starting position."
+    },
+    {
+      "name": "Sled Pull",
+      "type": "functional",
+      "muscle_groups": ["hamstrings", "glutes", "back", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sled", "rope", "weight plates"],
+      "movement": "Pull sled backward using leg drive and upper body strength, maintaining proper posture and form."
+    },
+    {
+      "name": "Agility Ladder Drills",
+      "type": "functional",
+      "muscle_groups": ["legs", "Abdominals", "coordination"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["agility ladder"],
+      "movement": "Move through ladder rungs using various footwork patterns, maintaining quick feet and proper form."
+    },
+    {
+      "name": "Prowler Push",
+      "type": "functional",
+      "muscle_groups": ["legs", "Abdominals", "shoulders", "chest"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["prowler"],
+      "movement": "Push prowler forward using leg drive and upper body strength, maintaining proper posture and form."
+    },
+    {
+      "name": "Rope Climb",
+      "type": "functional",
+      "muscle_groups": ["back", "arms", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["rope"],
+      "movement": "Grip rope with hands and feet, pull body up while maintaining proper form and technique."
+    },
+    {
+      "name": "Tire Flip",
+      "type": "functional",
+      "muscle_groups": ["legs", "back", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["tire"],
+      "movement": "Start in squat position with hands under tire, lift and flip tire using leg drive and upper body strength."
+    },
+    {
+      "name": "Sledgehammer Strike",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "shoulders", "back", "grip"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sledgehammer", "tire"],
+      "movement": "Start with hammer overhead, slam it down onto tire while engaging core and rotating through the movement."
+    },
+    {
+      "name": "Crawling Plank",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "shoulders", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start in a plank position with hands and feet on the ground, maintain this position."
+    },
+    {
+      "name": "Kettlebell Clean and Press",
+      "type": "functional",
+      "muscle_groups": ["shoulders", "Abdominals", "legs", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"],
+      "movement": "Start with kettlebell on ground, lift it to shoulder height, then press it overhead."
+    },
+    {
+      "name": "Sandbag Shoulder-to-Shoulder",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "shoulders", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sandbag"],
+      "movement": "Start with sandbag between legs, lift it explosively to shoulder using leg drive and upper body strength."
+    },
+    {
+      "name": "Crawling Bear",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "shoulders", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start on back with hands and feet, crawl forward using arm and leg drive."
+    },
+    {
+      "name": "Medicine Ball Woodchop",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "shoulders", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball"],
+      "movement": "Start in a squat position with ball at chest, chop it down to ground while standing up."
+    },
+    {
+      "name": "Kettlebell Snatch",
+      "type": "functional",
+      "muscle_groups": ["shoulders", "Abdominals", "legs", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"],
+      "movement": "Start with kettlebell on ground, lift it to shoulder height, then snatch it overhead."
+    },
+    {
+      "name": "Sandbag Get-up",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "shoulders", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sandbag"],
+      "movement": "Start lying on back with sandbag on chest, stand up through various positions while maintaining weight position."
+    },
+    {
+      "name": "Battle Ropes Wave",
+      "type": "functional",
+      "muscle_groups": ["shoulders", "Abdominals", "arms", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["battle ropes"],
+      "movement": "Hold rope ends and create alternating waves by moving arms up and down in a quick, powerful motion."
+    },
+    {
+      "name": "Sled Drag",
+      "type": "functional",
+      "muscle_groups": ["legs", "Abdominals", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sled"],
+      "movement": "Attach harness to sled and walk backward while dragging sled, maintaining proper posture and form."
+    },
+    {
+      "name": "Medicine Ball Chest Pass",
+      "type": "functional",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball", "wall"],
+      "movement": "Start in a squat position with ball at chest, squat down then explosively stand up while throwing ball to target on wall."
+    },
+    {
+      "name": "Kettlebell Windmill",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "shoulders", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"],
+      "movement": "Start with kettlebell between legs, swing it forward and up to shoulder height, then swing it back down to starting position."
+    },
+    {
+      "name": "Sandbag Rotational Carry",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "back", "shoulders", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sandbag"],
+      "movement": "Hold sandbag in various positions and walk forward while maintaining upright posture and engaged core."
+    },
+    {
+      "name": "Battle Ropes Alternating Wave",
+      "type": "functional",
+      "muscle_groups": ["shoulders", "Abdominals", "arms", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["battle ropes"],
+      "movement": "Hold rope ends and create alternating waves by moving arms up and down in a quick, powerful motion."
+    },
+    {
+      "name": "Sled Lateral Push",
+      "type": "functional",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sled", "weight plates"],
+      "movement": "Push sled sideways using leg drive and upper body strength, maintaining proper posture and form."
+    },
+    {
+      "name": "Medicine Ball Side Throw",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "shoulders", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball", "wall"],
+      "movement": "Start in a squat position with ball at chest, squat down then explosively stand up while throwing ball to target on wall."
+    },
+    {
+      "name": "Kettlebell Goblet Squat",
+      "type": "functional",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"],
+      "movement": "Start with kettlebell between legs, squat down while maintaining upright posture and engaged core."
+    },
+    {
+      "name": "Sandbag Overhead Carry",
+      "type": "functional",
+      "muscle_groups": ["shoulders", "Abdominals", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sandbag"],
+      "movement": "Hold sandbag in various positions and walk forward while maintaining upright posture and engaged core."
+    },
+    {
+      "name": "Battle Ropes Power Slam",
+      "type": "functional",
+      "muscle_groups": ["shoulders", "Abdominals", "arms", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["battle ropes"],
+      "movement": "Hold rope ends and slam them down forcefully while squatting, then pull them back up and repeat."
+    },
+    {
+      "name": "Sled Reverse Push",
+      "type": "functional",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sled", "weight plates"],
+      "movement": "Push sled backward using leg drive and upper body strength, maintaining proper posture and form."
+    },
+    {
+      "name": "Medicine Ball Overhead Slam",
+      "type": "functional",
+      "muscle_groups": ["shoulders", "Abdominals", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball"],
+      "movement": "Start with ball overhead, slam it down to ground while standing up."
+    },
+    {
+      "name": "Kettlebell Front Squat",
+      "type": "functional",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"],
+      "movement": "Start with kettlebell on ground, squat down while maintaining upright posture and engaged core."
+    },
+    {
+      "name": "Sandbag Zercher Carry",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "back", "shoulders", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sandbag"],
+      "movement": "Start with sandbag between legs, lift it explosively to shoulder using leg drive and upper body strength."
+    },
+    {
+      "name": "Battle Ropes Double Wave",
+      "type": "functional",
+      "muscle_groups": ["shoulders", "Abdominals", "arms", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["battle ropes"],
+      "movement": "Hold rope ends and create alternating waves by moving arms up and down in a quick, powerful motion."
+    },
+    {
+      "name": "Sled Forward Pull",
+      "type": "functional",
+      "muscle_groups": ["hamstrings", "glutes", "Abdominals", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sled", "rope", "weight plates"],
+      "movement": "Pull sled forward using leg drive and upper body strength, maintaining proper posture and form."
+    },
+    {
+      "name": "Medicine Ball Squat Throw",
+      "type": "functional",
+      "muscle_groups": ["legs", "Abdominals", "shoulders", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball", "wall"],
+      "movement": "Start in a squat position with ball at chest, squat down then explosively stand up while throwing ball to target on wall."
+    },
+    {
+      "name": "Kettlebell Deadlift",
+      "type": "functional",
+      "muscle_groups": ["hamstrings", "glutes", "Abdominals", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"],
+      "movement": "Start with kettlebell on ground, lift it to shoulder height, then lift it up while standing up."
+    },
+    {
+      "name": "Sandbag Bear Hug Carry",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "back", "shoulders", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sandbag"],
+      "movement": "Start with sandbag between legs, lift it explosively to shoulder using leg drive and upper body strength."
+    },
+    {
+      "name": "Battle Ropes Side Wave",
+      "type": "functional",
+      "muscle_groups": ["shoulders", "Abdominals", "arms", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["battle ropes"],
+      "movement": "Hold rope ends and create powerful waves by moving arms in various patterns while maintaining core stability."
+    },
+    {
+      "name": "Sled Backward Pull",
+      "type": "functional",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sled", "rope", "weight plates"],
+      "movement": "Pull sled backward using leg drive and upper body strength, maintaining proper posture and form."
+    },
+    {
+      "name": "Medicine Ball Overhead Squat",
+      "type": "functional",
+      "muscle_groups": ["legs", "Abdominals", "shoulders", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball"],
+      "movement": "Start in a squat position with ball at chest, squat down while maintaining upright posture and engaged core."
+    },
+    {
+      "name": "Kettlebell Racked Carry",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "shoulders", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"],
+      "movement": "Start with kettlebell on ground, lift it to shoulder height, then walk forward while maintaining upright posture and engaged core."
+    },
+    {
+      "name": "Sandbag Shoulder Get-up",
+      "type": "functional",
+      "muscle_groups": ["Abdominals", "shoulders", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sandbag"],
+      "movement": "Start lying on back with sandbag on chest, stand up through various positions while maintaining weight position."
+    },
+    {
+      "name": "Battle Ropes In-and-Out Wave",
+      "type": "functional",
+      "muscle_groups": ["shoulders", "Abdominals", "arms", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["battle ropes"],
+      "movement": "Hold rope ends and create alternating waves by moving arms up and down in a quick, powerful motion."
+    },
+    {
+      "name": "Sled Lateral Pull",
+      "type": "functional",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sled", "rope", "weight plates"],
+      "movement": "Pull sled sideways using leg drive and upper body strength, maintaining proper posture and form."
+    },
+    {
+      "name": "TRX Atomic Push-up",
+      "type": "functional",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["trx suspension trainer"],
+      "movement": "Start in a plank position with hands and feet on the ground, maintain this position."
+    },
+    {
+      "name": "Slider Push-up to Pike",
+      "type": "functional",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sliders"],
+      "movement": "Start in a plank position with hands and feet on the ground, maintain this position."
+    },
+    {
+      "name": "BOSU Squat to Press",
+      "type": "functional",
+      "muscle_groups": ["legs", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["bosu ball", "dumbbells"],
+      "movement": "Start in a squat position with ball between feet, press ball overhead while standing up."
+    },
+    {
+      "name": "Resistance Band Deadlift",
+      "type": "functional",
+      "muscle_groups": ["hamstrings", "glutes", "back", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["resistance bands"],
+      "movement": "Start with resistance bands around ankles, lift them up while standing up."
+    },
+    {
+      "name": "Agility Ladder Lateral Shuffle",
+      "type": "functional",
+      "muscle_groups": ["legs", "Abdominals", "coordination"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["agility ladder"],
+      "movement": "Move through ladder rungs using various footwork patterns, maintaining quick feet and proper form."
+    },
+    {
+      "name": "Cone Lateral Bounds",
+      "type": "functional",
+      "muscle_groups": ["legs", "Abdominals", "coordination"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["cones"],
+      "movement": "Start in a squat position with feet and knees together, move feet out to cones while maintaining proper form."
+    },
+    {
+      "name": "Plyo Box Step-up to Press",
+      "type": "functional",
+      "muscle_groups": ["legs", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["plyo box", "dumbbells"],
+      "movement": "Start in a squat position with feet and knees together, jump onto box while standing up."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "user_email": "user@example.com",
+  "user_password": "password123",
+  "workout_types": ["Bodyweight Training"],
+  "equipment_available": [
+    "Pull-up Bar",
+    "Dip Bars",
+    "Push-up Bars",
+    "Parallettes",
+    "Gymnastic Rings",
+    "TRX Suspension Trainer",
+    "Ab Wheel",
+    "Jump Rope",
+    "Sliders",
+    "BOSU Ball",
+    "Plyo Box",
+    "Resistance Bands"
+  ],
+  "muscle_groups": ["Full Body", "Core", "Upper Body"],
+  "number_of_exercises": 10,
+  "number_of_workouts": 1,
+  "include_supersets": true,
+  "fitness_goal": "Muscle Gain",
+  "order_by": "Muscle Group"
+}

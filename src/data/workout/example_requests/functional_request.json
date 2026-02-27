@@ -1,0 +1,23 @@
+{
+  "user_email": "user@example.com",
+  "user_password": "password123",
+  "workout_types": ["Functional"],
+  "equipment_available": [
+    "Slam Balls",
+    "Wall Balls",
+    "Plyo Box",
+    "Resistance Sled",
+    "Resistance Bands",
+    "BOSU Ball",
+    "Medicine Ball",
+    "Kettlebell",
+    "Battle Ropes",
+    "TRX Suspension Trainer"
+  ],
+  "muscle_groups": ["Full Body", "Core", "Shoulders"],
+  "number_of_exercises": 8,
+  "number_of_workouts": 1,
+  "include_supersets": false,
+  "fitness_goal": "Functional Strength",
+  "order_by": "Muscle Group"
+}

@@ -1,0 +1,483 @@
+{
+  "exercises": [
+    {
+      "name": "Burpees",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start standing, drop into a squat, kick feet back into plank, perform push-up, jump feet forward, and explode upward with arms overhead."
+    },
+    {
+      "name": "Mountain Climbers",
+      "type": "hiit",
+      "muscle_groups": ["Abdominals", "shoulders", "chest", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start in plank position and alternate bringing knees towards chest in a running motion while maintaining plank position."
+    },
+    {
+      "name": "Jumping Jacks",
+      "type": "hiit",
+      "muscle_groups": ["legs", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start with feet together and arms at sides, then jump feet apart while raising arms overhead, returning to start position."
+    },
+    {
+      "name": "High Knees",
+      "type": "hiit",
+      "muscle_groups": ["legs", "Abdominals", "hip flexors"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Run in place while lifting knees high towards chest, alternating legs in a quick, rhythmic motion."
+    },
+    {
+      "name": "Jump Squats",
+      "type": "hiit",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Lower into squat position, then explosively jump upward, landing softly back into squat position."
+    },
+    {
+      "name": "Push-up to Plank",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "triceps"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start in plank position, perform push-up, then return to plank position with core engaged."
+    },
+    {
+      "name": "Jump Rope",
+      "type": "hiit",
+      "muscle_groups": ["calves", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["jump rope"],
+      "movement": "Jump over rope while rotating wrists to swing rope under feet, maintaining a slight bounce on balls of feet."
+    },
+    {
+      "name": "Sprint Intervals",
+      "type": "hiit",
+      "muscle_groups": ["legs", "Abdominals", "cardio"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Run at maximum speed for short duration, followed by recovery period, repeating the cycle."
+    },
+    {
+      "name": "Plank to Downward Dog",
+      "type": "hiit",
+      "muscle_groups": ["shoulders", "Abdominals", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start in plank position, then push hips up and back into downward dog position, maintaining straight arms and legs."
+    },
+    {
+      "name": "Jump Lunges",
+      "type": "hiit",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start in lunge position, jump and switch legs mid-air, landing in opposite lunge position."
+    },
+    {
+      "name": "Russian Twist",
+      "type": "hiit",
+      "muscle_groups": ["Abdominals", "obliques", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Sit with knees bent, lean back slightly, and rotate torso from side to side while maintaining balance."
+    },
+    {
+      "name": "Box Jumps",
+      "type": "hiit",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["box"],
+      "movement": "Start standing in front of box, squat down and explosively jump onto box, landing softly with both feet."
+    },
+    {
+      "name": "Plank Jacks",
+      "type": "hiit",
+      "muscle_groups": ["Abdominals", "shoulders", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start in plank position, jump feet apart and together while maintaining plank position and core engagement."
+    },
+    {
+      "name": "Kettlebell Swings",
+      "type": "hiit",
+      "muscle_groups": ["hamstrings", "glutes", "Abdominals", "shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"],
+      "movement": "Start with kettlebell between legs, hinge at hips and swing kettlebell forward and up to shoulder height using hip drive."
+    },
+    {
+      "name": "Battle Ropes",
+      "type": "hiit",
+      "muscle_groups": ["shoulders", "Abdominals", "arms", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["battle ropes"],
+      "movement": "Hold rope ends and create alternating waves by moving arms up and down in a quick, powerful motion."
+    },
+    {
+      "name": "Medicine Ball Slams",
+      "type": "hiit",
+      "muscle_groups": ["Abdominals", "shoulders", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball"],
+      "movement": "Start with ball overhead, slam it forcefully to ground while squatting, catch on bounce and repeat."
+    },
+    {
+      "name": "Sprint Shuttle Runs",
+      "type": "hiit",
+      "muscle_groups": ["legs", "Abdominals", "cardio"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["cones"],
+      "movement": "Sprint between two points, touching ground at each end, maintaining speed throughout the movement."
+    },
+    {
+      "name": "Jumping Split Squats",
+      "type": "hiit",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start in lunge position, jump and switch legs mid-air, landing in opposite lunge position with control."
+    },
+    {
+      "name": "Plank to Push-up",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "triceps"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start in forearm plank, push up to full plank position, then lower back to forearm plank."
+    },
+    {
+      "name": "Sprint Burpees",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Perform burpee with maximum speed and power, adding a sprint in place between repetitions."
+    },
+    {
+      "name": "Mountain Climber Burpees",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Perform burpee, then add mountain climbers in plank position before jumping back up."
+    },
+    {
+      "name": "Jump Rope Double Unders",
+      "type": "hiit",
+      "muscle_groups": ["calves", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["jump rope"],
+      "movement": "Jump rope with rope passing under feet twice per jump, maintaining quick wrist rotation and timing."
+    },
+    {
+      "name": "Sprint to Box Jump",
+      "type": "hiit",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["box"],
+      "movement": "Sprint to box, then immediately perform box jump, landing softly with both feet on top."
+    },
+    {
+      "name": "Plank to Pike",
+      "type": "hiit",
+      "muscle_groups": ["shoulders", "Abdominals", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start in plank position, then lift hips up and back, forming an inverted V shape with body."
+    },
+    {
+      "name": "Kettlebell Snatch",
+      "type": "hiit",
+      "muscle_groups": ["shoulders", "Abdominals", "legs", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"],
+      "movement": "Start with kettlebell between legs, swing it up overhead in one fluid motion, ending with arm locked out."
+    },
+    {
+      "name": "Battle Ropes Power Slams",
+      "type": "hiit",
+      "muscle_groups": ["shoulders", "Abdominals", "arms", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["battle ropes"],
+      "movement": "Hold rope ends and slam them down forcefully while squatting, creating powerful waves in the ropes."
+    },
+    {
+      "name": "Medicine Ball Overhead Slam",
+      "type": "hiit",
+      "muscle_groups": ["shoulders", "Abdominals", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball"],
+      "movement": "Start with ball overhead, slam it forcefully to ground while engaging core and legs."
+    },
+    {
+      "name": "Sprint to Push-up",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Sprint to designated point, drop into push-up position, perform push-up, then sprint back."
+    },
+    {
+      "name": "Jumping Split Squats with Rotation",
+      "type": "hiit",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Perform jumping split squat while rotating torso towards front leg, alternating sides with each jump."
+    },
+    {
+      "name": "Plank to Side Plank",
+      "type": "hiit",
+      "muscle_groups": ["Abdominals", "shoulders", "obliques"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"],
+      "movement": "Start in plank position, rotate to side plank, then return to center plank, alternating sides."
+    },
+    {
+      "name": "Kettlebell Clean and Press",
+      "type": "hiit",
+      "muscle_groups": ["shoulders", "Abdominals", "legs", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"],
+      "movement": "Start with kettlebell between legs, clean it to rack position, then press overhead in one fluid motion."
+    },
+    {
+      "name": "Battle Ropes Alternating Wave",
+      "type": "hiit",
+      "muscle_groups": ["shoulders", "Abdominals", "arms", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["battle ropes"]
+    },
+    {
+      "name": "Medicine Ball Rotational Throw",
+      "type": "hiit",
+      "muscle_groups": ["Abdominals", "shoulders", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball", "wall"]
+    },
+    {
+      "name": "Sprint to Burpee Box Jump",
+      "type": "hiit",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["box"]
+    },
+    {
+      "name": "Burpee Pull-up",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["pull-up bar"]
+    },
+    {
+      "name": "Sprint to Medicine Ball Slam",
+      "type": "hiit",
+      "muscle_groups": ["shoulders", "Abdominals", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball"]
+    },
+    {
+      "name": "Plank to Burpee",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"]
+    },
+    {
+      "name": "Kettlebell Thruster",
+      "type": "hiit",
+      "muscle_groups": ["shoulders", "Abdominals", "legs", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"]
+    },
+    {
+      "name": "Battle Ropes Double Wave Sprint",
+      "type": "hiit",
+      "muscle_groups": ["shoulders", "Abdominals", "arms", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["battle ropes"]
+    },
+    {
+      "name": "Medicine Ball Squat to Overhead Throw",
+      "type": "hiit",
+      "muscle_groups": ["legs", "Abdominals", "shoulders", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball", "wall"]
+    },
+    {
+      "name": "Sprint to Box Jump to Burpee",
+      "type": "hiit",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["box"]
+    },
+    {
+      "name": "Plank to Side Plank to Pike",
+      "type": "hiit",
+      "muscle_groups": ["Abdominals", "shoulders", "obliques"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"]
+    },
+    {
+      "name": "Kettlebell Swing to Snatch",
+      "type": "hiit",
+      "muscle_groups": ["shoulders", "Abdominals", "legs", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"]
+    },
+    {
+      "name": "Battle Ropes Power Slam to Wave",
+      "type": "hiit",
+      "muscle_groups": ["shoulders", "Abdominals", "arms", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["battle ropes"]
+    },
+    {
+      "name": "Medicine Ball Overhead Slam to Squat",
+      "type": "hiit",
+      "muscle_groups": ["shoulders", "Abdominals", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball"]
+    },
+    {
+      "name": "Sprint to Push-up to Box Jump",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["box"]
+    },
+    {
+      "name": "Jumping Split Squats with Medicine Ball",
+      "type": "hiit",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball"]
+    },
+    {
+      "name": "Plank to Side Plank to Push-up",
+      "type": "hiit",
+      "muscle_groups": ["Abdominals", "shoulders", "obliques", "chest"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["none"]
+    },
+    {
+      "name": "TRX Burpee",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["trx suspension trainer"]
+    },
+    {
+      "name": "TRX Mountain Climber",
+      "type": "hiit",
+      "muscle_groups": ["Abdominals", "shoulders", "chest", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["trx suspension trainer"]
+    },
+    {
+      "name": "Slider Push-up",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "triceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sliders"]
+    },
+    {
+      "name": "BOSU Burpee",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["bosu ball"]
+    },
+    {
+      "name": "Resistance Band Burpee",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["resistance bands"]
+    },
+    {
+      "name": "Agility Ladder Burpee",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["agility ladder"]
+    },
+    {
+      "name": "Cone Shuttle Run",
+      "type": "hiit",
+      "muscle_groups": ["legs", "Abdominals", "cardio"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["cones"]
+    },
+    {
+      "name": "Plyo Box Burpee",
+      "type": "hiit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["plyo box"]
+    }
+  ]
+}

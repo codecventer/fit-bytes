@@ -1,0 +1,25 @@
+{
+  "user_email": "user@example.com",
+  "user_password": "password123",
+  "workout_types": ["High-Intensity Interval Training"],
+  "equipment_available": [
+    "Jump Rope",
+    "Kettlebells",
+    "Battle Ropes",
+    "Medicine Ball",
+    "Slam Ball",
+    "Resistance Bands",
+    "Plyo Box",
+    "Agility Ladder",
+    "TRX Suspension Trainer",
+    "Sandbag",
+    "Resistance Sled"
+  ],
+  "muscle_groups": ["Full Body", "Cardiovascular"],
+  "number_of_exercises": 12,
+  "number_of_workouts": 1,
+  "include_supersets": true,
+  "fitness_goal": "Fat Loss",
+  "laps": 2,
+  "order_by": "Compound"
+}

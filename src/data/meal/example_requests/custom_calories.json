@@ -1,0 +1,19 @@
+{
+  "user_email": "user@example.com",
+  "user_password": "password123",
+  "meals_per_day": 4,
+  "meals_for_days": 5,
+  "activity_level": "Very Active",
+  "nutritional_goal": "Muscle Gain",
+  "dietary_restrictions": ["Dairy", "Gluten"],
+  "meal_time_preference": "Breakfast",
+  "custom_caloric_requirements": {
+    "total_calories": 2500,
+    "protein_calories": 800,
+    "carbohydrate_calories": 1000,
+    "fat_calories": 700,
+    "fiber_calories": 100,
+    "sugar_calories": 200,
+    "sodium_mg": 2300
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "user_email": "user@example.com",
+  "user_password": "password123",
+  "workout_types": ["Crossfit"],
+  "equipment_available": [
+    "Barbells",
+    "Kettlebells",
+    "Dumbbells",
+    "Pull-up Bar",
+    "Rowing Machine",
+    "Air Bike",
+    "Wall Balls",
+    "Medicine Ball",
+    "Plyo Box",
+    "Rope Climbing System"
+  ],
+  "muscle_groups": ["Full Body"],
+  "number_of_exercises": 12,
+  "number_of_workouts": 1,
+  "include_supersets": true,
+  "fitness_goal": "Strength Building",
+  "order_by": "Random"
+}

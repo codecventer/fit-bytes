@@ -1,0 +1,164 @@
+{
+  "exercises": [
+    {
+      "name": "TRX Row",
+      "type": "suspension",
+      "muscle_groups": ["Back", "Biceps", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Push-up",
+      "type": "suspension",
+      "muscle_groups": ["Chest", "Shoulders", "Triceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Pike",
+      "type": "suspension",
+      "muscle_groups": ["Shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Hamstring Curl",
+      "type": "suspension",
+      "muscle_groups": ["Hamstrings", "Glutes", "Calves"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Atomic Push-up",
+      "type": "suspension",
+      "muscle_groups": ["Chest", "Shoulders", "Triceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Y-Fly",
+      "type": "suspension",
+      "muscle_groups": ["Shoulders", "Upper Back"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Bicep Curl",
+      "type": "suspension",
+      "muscle_groups": ["Biceps", "Shoulders"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Tricep Extension",
+      "type": "suspension",
+      "muscle_groups": ["Triceps", "Shoulders"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Chest Press",
+      "type": "suspension",
+      "muscle_groups": ["Chest", "Shoulders", "Triceps"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Single Leg Squat",
+      "type": "suspension",
+      "muscle_groups": ["Quadriceps", "Glutes", "Hamstrings"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Lunge",
+      "type": "suspension",
+      "muscle_groups": ["Quadriceps", "Glutes", "Hamstrings"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Plank",
+      "type": "suspension",
+      "muscle_groups": ["Abdominals", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Side Plank",
+      "type": "suspension",
+      "muscle_groups": ["Obliques", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Mountain Climber",
+      "type": "suspension",
+      "muscle_groups": ["Abdominals", "Shoulders", "Hip Flexors"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Knee Tuck",
+      "type": "suspension",
+      "muscle_groups": ["Abdominals", "Hip Flexors"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Fallout",
+      "type": "suspension",
+      "muscle_groups": ["Abdominals", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Deltoid Fly",
+      "type": "suspension",
+      "muscle_groups": ["Shoulders", "Upper Back"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Low Row",
+      "type": "suspension",
+      "muscle_groups": ["Back", "Biceps", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX High Row",
+      "type": "suspension",
+      "muscle_groups": ["Back", "Biceps", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    },
+    {
+      "name": "TRX Sprinter Start",
+      "type": "suspension",
+      "muscle_groups": ["Quadriceps", "Hamstrings", "Glutes", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["TRX Suspension Trainer"]
+    }
+  ]
+}

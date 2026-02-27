@@ -1,0 +1,513 @@
+{
+  "exercises": [
+    {
+      "name": "Thruster",
+      "type": "crossfit",
+      "muscle_groups": ["legs", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell", "dumbbells"],
+      "movement": "Start with weight at shoulders, squat down, then explosively stand up while pressing weight overhead."
+    },
+    {
+      "name": "Wall Ball Shot",
+      "type": "crossfit",
+      "muscle_groups": ["legs", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["medicine ball", "wall"],
+      "movement": "Start in squat position with ball at chest, squat down then explosively stand up while throwing ball to target on wall."
+    },
+    {
+      "name": "Snatch",
+      "type": "crossfit",
+      "muscle_groups": ["legs", "back", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell"],
+      "movement": "Start with weight on ground, pull it overhead in one fluid motion while dropping into squat position."
+    },
+    {
+      "name": "Clean and Jerk",
+      "type": "crossfit",
+      "muscle_groups": ["legs", "back", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell"],
+      "movement": "First pull weight to shoulders (clean), then press it overhead while splitting legs (jerk)."
+    },
+    {
+      "name": "Box Jump",
+      "type": "crossfit",
+      "muscle_groups": ["legs", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["box"],
+      "movement": "Start standing in front of box, squat down and explosively jump onto box, landing softly with both feet."
+    },
+    {
+      "name": "Double-Unders",
+      "type": "crossfit",
+      "muscle_groups": ["legs", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["jump rope"],
+      "movement": "Jump rope with rope passing under feet twice per jump, maintaining quick wrist rotation and timing."
+    },
+    {
+      "name": "Burpee",
+      "type": "crossfit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": [],
+      "movement": "Start standing, drop into a squat, kick feet back into plank, perform push-up, jump feet forward, and explode upward with arms overhead."
+    },
+    {
+      "name": "Kettlebell Swing",
+      "type": "crossfit",
+      "muscle_groups": ["hamstrings", "glutes", "Abdominals", "shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"],
+      "movement": "Start with kettlebell between legs, hinge at hips and swing kettlebell forward and up to shoulder height using hip drive."
+    },
+    {
+      "name": "Deadlift",
+      "type": "crossfit",
+      "muscle_groups": ["hamstrings", "glutes", "back", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell"],
+      "movement": "Start with weight on ground, hinge at hips and lift weight by extending hips and knees while maintaining straight back."
+    },
+    {
+      "name": "Overhead Squat",
+      "type": "crossfit",
+      "muscle_groups": ["legs", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell"],
+      "movement": "Hold weight overhead with arms locked, then squat down while maintaining weight position and upright torso."
+    },
+    {
+      "name": "Muscle-Up",
+      "type": "crossfit",
+      "muscle_groups": ["back", "chest", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["rings", "pull-up bar"],
+      "movement": "Start hanging from rings/bar, pull up explosively, then transition over the rings/bar into support position."
+    },
+    {
+      "name": "Handstand Push-Up",
+      "type": "crossfit",
+      "muscle_groups": ["shoulders", "triceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["wall"],
+      "movement": "Start in handstand position against wall, lower head to ground, then press back up to full handstand."
+    },
+    {
+      "name": "Sled Push",
+      "type": "crossfit",
+      "muscle_groups": ["legs", "Abdominals", "shoulders", "chest"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sled"],
+      "movement": "Push sled forward using leg drive and upper body strength, maintaining proper posture and form."
+    },
+    {
+      "name": "Rowing",
+      "type": "crossfit",
+      "muscle_groups": ["legs", "back", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["rower"],
+      "movement": "Start with legs extended and arms forward, pull handle while bending knees and leaning back, then return to start position."
+    },
+    {
+      "name": "Farmer's Carry",
+      "type": "crossfit",
+      "muscle_groups": ["forearms", "Abdominals", "back", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["dumbbells", "kettlebells"],
+      "movement": "Hold weights at sides and walk forward while maintaining upright posture and engaged core."
+    },
+    {
+      "name": "Sledgehammer Slam",
+      "type": "crossfit",
+      "muscle_groups": ["shoulders", "Abdominals", "back", "arms"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sledgehammer", "tire"],
+      "movement": "Start with hammer overhead, slam it down onto tire while engaging core and rotating through the movement."
+    },
+    {
+      "name": "Rope Climb",
+      "type": "crossfit",
+      "muscle_groups": ["back", "arms", "Abdominals", "legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["rope"],
+      "movement": "Grip rope with hands and feet, pull body up while maintaining proper form and technique."
+    },
+    {
+      "name": "Box Jump Over",
+      "type": "crossfit",
+      "muscle_groups": ["legs", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["box"],
+      "movement": "Start standing in front of box, jump onto box and immediately jump over to other side, landing softly."
+    },
+    {
+      "name": "Ring Row",
+      "type": "crossfit",
+      "muscle_groups": ["back", "biceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["rings"],
+      "movement": "Start with arms extended, lean back and pull body up towards rings while maintaining straight body line."
+    },
+    {
+      "name": "Ring Dip",
+      "type": "crossfit",
+      "muscle_groups": ["chest", "shoulders", "triceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["rings"],
+      "movement": "Start with arms straight on rings, lower body by bending elbows, then push back up to start position."
+    },
+    {
+      "name": "Yoke Carry",
+      "type": "crossfit",
+      "muscle_groups": ["Legs", "Abdominals", "Shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Yoke"],
+      "movement": "Lift yoke onto shoulders and walk forward while maintaining upright posture and core stability."
+    },
+    {
+      "name": "Bear Crawl",
+      "type": "crossfit",
+      "muscle_groups": ["Shoulders", "Abdominals", "Legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": [],
+      "movement": "Move forward on hands and feet with knees slightly bent, maintaining a low position and engaging core."
+    },
+    {
+      "name": "SkiErg Pull",
+      "type": "crossfit",
+      "muscle_groups": ["Back", "Abdominals", "Arms"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["SkiErg"],
+      "movement": "Pull handles down and back in a skiing motion while maintaining proper posture and core engagement."
+    },
+    {
+      "name": "Sandbag Carry",
+      "type": "crossfit",
+      "muscle_groups": ["Legs", "Abdominals", "Grip"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Sandbag"],
+      "movement": "Hold sandbag in various positions and walk forward while maintaining proper posture and core stability."
+    },
+    {
+      "name": "GHD Sit-Up",
+      "type": "crossfit",
+      "muscle_groups": ["Abdominals"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["Glute Ham Developer (GHD)"],
+      "movement": "Start lying on GHD machine, perform full range sit-up while maintaining control throughout the movement."
+    },
+    {
+      "name": "Atlas Stone Lift",
+      "type": "crossfit",
+      "muscle_groups": ["Legs", "Back", "Abdominals", "Arms"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Atlas Stone"],
+      "movement": "Start with stone on ground, lift it to lap, then to shoulder, using leg drive and upper body strength."
+    },
+    {
+      "name": "Pistol Squat",
+      "type": "crossfit",
+      "muscle_groups": ["Legs", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": [],
+      "movement": "Stand on one leg, extend other leg forward, then squat down on standing leg while maintaining balance."
+    },
+    {
+      "name": "Dumbbell Devil's Press",
+      "type": "crossfit",
+      "muscle_groups": ["Full Body"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Dumbbells"],
+      "movement": "Start with dumbbells on ground, perform burpee, then clean and press dumbbells overhead in one fluid motion."
+    },
+    {
+      "name": "Log Press",
+      "type": "crossfit",
+      "muscle_groups": ["Shoulders", "Abdominals", "Arms"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Log Bar"],
+      "movement": "Start with log at chest, press it overhead while maintaining core stability and proper form."
+    },
+    {
+      "name": "Turkish Get-Up",
+      "type": "crossfit",
+      "muscle_groups": ["Full Body"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Kettlebell", "Dumbbell"],
+      "movement": "Start lying on back with weight overhead, then stand up through various positions while maintaining weight position."
+    },
+    {
+      "name": "Box Step-Up",
+      "type": "crossfit",
+      "muscle_groups": ["Legs", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Plyo Box", "Dumbbells", "Barbells"],
+      "movement": "Step up onto box with one foot while holding weights, bring other foot up, then step back down."
+    },
+    {
+      "name": "Bar Muscle-Up",
+      "type": "crossfit",
+      "muscle_groups": ["Back", "Arms", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Pull-up Bar"],
+      "movement": "Start hanging from bar, pull up explosively, then transition over the bar into support position."
+    },
+    {
+      "name": "Ring Muscle-Up",
+      "type": "crossfit",
+      "muscle_groups": ["Back", "Arms", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Gymnastic Rings"],
+      "movement": "Start hanging from rings, pull up explosively, then transition over the rings into support position."
+    },
+    {
+      "name": "Handstand Walk",
+      "type": "crossfit",
+      "muscle_groups": ["Shoulders", "Abdominals", "Arms"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": [],
+      "movement": "Walk on hands and feet in handstand position, maintaining balance and core engagement."
+    },
+    {
+      "name": "Burpee Box Jump",
+      "type": "crossfit",
+      "muscle_groups": ["Full Body"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Plyo Box"],
+      "movement": "Perform burpee, then jump onto box with both feet."
+    },
+    {
+      "name": "Kettlebell Snatch",
+      "type": "crossfit",
+      "muscle_groups": ["Full Body"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Kettlebell"],
+      "movement": "Start with weight on ground, pull it overhead in one fluid motion while dropping into squat position."
+    },
+    {
+      "name": "Power Clean",
+      "type": "crossfit",
+      "muscle_groups": ["Legs", "Back", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Barbells", "Dumbbells"],
+      "movement": "Start with weight on ground, pull it to shoulders (clean), then press it overhead while splitting legs (jerk)."
+    },
+    {
+      "name": "Push Jerk",
+      "type": "crossfit",
+      "muscle_groups": ["Shoulders", "Abdominals", "Legs"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Barbells", "Dumbbells"],
+      "movement": "Start with weight on ground, pull it to shoulders (clean), then press it overhead while splitting legs (jerk)."
+    },
+    {
+      "name": "Split Jerk",
+      "type": "crossfit",
+      "muscle_groups": ["Shoulders", "Legs", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Barbells", "Dumbbells"],
+      "movement": "Start with weight on ground, pull it to shoulders (clean), then press it overhead while splitting legs (jerk)."
+    },
+    {
+      "name": "Dumbbell Box Step-Over",
+      "type": "crossfit",
+      "muscle_groups": ["Legs", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Plyo Box", "Dumbbells"],
+      "movement": "Step over box with one foot while holding weights, bring other foot up, then step back down."
+    },
+    {
+      "name": "L-Sit Hold",
+      "type": "crossfit",
+      "muscle_groups": ["Abdominals", "Arms"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": [
+        "Parallettes",
+        "Dip Bars",
+        "Pull-up Bar",
+        "Gymnastic Rings"
+      ],
+      "movement": "Hold L-sit position with body straight, engage core and maintain balance."
+    },
+    {
+      "name": "Dumbbell Thruster",
+      "type": "crossfit",
+      "muscle_groups": ["Legs", "Shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Dumbbells"],
+      "movement": "Start with weight at shoulders, squat down, then explosively stand up while pressing weight overhead."
+    },
+    {
+      "name": "Dumbbell Hang Clean and Jerk",
+      "type": "crossfit",
+      "muscle_groups": ["Full Body"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Dumbbells"],
+      "movement": "Start with weight on ground, pull it to shoulders (clean), then press it overhead while splitting legs (jerk)."
+    },
+    {
+      "name": "Sled Push",
+      "type": "crossfit",
+      "muscle_groups": ["Legs", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Resistance Sled"],
+      "movement": "Push sled forward using leg drive and upper body strength, maintaining proper posture and form."
+    },
+    {
+      "name": "Sled Drag",
+      "type": "crossfit",
+      "muscle_groups": ["Legs", "Abdominals", "Back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Resistance Sled"],
+      "movement": "Drag sled forward using leg drive and upper body strength, maintaining proper posture and form."
+    },
+    {
+      "name": "Toes-to-Bar",
+      "type": "crossfit",
+      "muscle_groups": ["Abdominals", "Grip"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Pull-up Bar"],
+      "movement": "Hang from pull-up bar with toes wrapped around bar, pull up to full extension."
+    },
+    {
+      "name": "Hollow Hold",
+      "type": "crossfit",
+      "muscle_groups": ["Abdominals"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": [],
+      "movement": "Hold hollow body position with core engaged and spine neutral."
+    },
+    {
+      "name": "Strict Press",
+      "type": "crossfit",
+      "muscle_groups": ["Shoulders", "Arms"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Barbells", "Dumbbells"],
+      "movement": "Start with weights at shoulders, press them overhead while maintaining core stability and proper form."
+    },
+    {
+      "name": "Box Jump Overs",
+      "type": "crossfit",
+      "muscle_groups": ["Legs", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Plyo Box"],
+      "movement": "Jump over box with both feet, landing softly."
+    },
+    {
+      "name": "TRX Ring Row",
+      "type": "crossfit",
+      "muscle_groups": ["back", "biceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["trx suspension trainer"],
+      "movement": "Start with feet on platform, pull handles up while bending knees and leaning back, then return to start position."
+    },
+    {
+      "name": "Slider Push-up to Plank",
+      "type": "crossfit",
+      "muscle_groups": ["chest", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["sliders"],
+      "movement": "Perform push-up to plank position, maintaining core stability and proper form."
+    },
+    {
+      "name": "BOSU Burpee Box Jump",
+      "type": "crossfit",
+      "muscle_groups": ["legs", "Abdominals", "cardio"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["bosu ball", "plyo box"],
+      "movement": "Perform burpee, then jump onto box with both feet."
+    },
+    {
+      "name": "Resistance Band Pull-up",
+      "type": "crossfit",
+      "muscle_groups": ["back", "biceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["resistance bands", "pull-up bar"],
+      "movement": "Hang from pull-up bar with resistance bands around arms, pull up to full extension."
+    },
+    {
+      "name": "Agility Ladder Box Jump",
+      "type": "crossfit",
+      "muscle_groups": ["legs", "Abdominals", "coordination"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["agility ladder", "plyo box"],
+      "movement": "Jump over agility ladder, landing softly with both feet."
+    },
+    {
+      "name": "Cone Sprint to Box Jump",
+      "type": "crossfit",
+      "muscle_groups": ["legs", "Abdominals", "cardio"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["cones", "plyo box"],
+      "movement": "Sprint to cone, perform box jump with both feet."
+    },
+    {
+      "name": "Plyo Box Burpee Box Jump",
+      "type": "crossfit",
+      "muscle_groups": ["legs", "Abdominals", "cardio"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["plyo box"],
+      "movement": "Perform burpee, then jump onto box with both feet."
+    }
+  ]
+}

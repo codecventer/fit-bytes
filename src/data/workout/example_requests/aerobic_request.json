@@ -1,0 +1,19 @@
+{
+  "user_email": "user@example.com",
+  "user_password": "password123",
+  "workout_types": ["Aerobic"],
+  "equipment_available": [
+    "Step Platform",
+    "Resistance Bands",
+    "Jump Rope",
+    "Agility Ladder",
+    "Cones"
+  ],
+  "muscle_groups": ["Quadriceps", "Glutes", "Calves", "Abdominals"],
+  "number_of_exercises": 8,
+  "number_of_workouts": 1,
+  "include_supersets": false,
+  "fitness_goal": "Fat Loss",
+  "laps": 3,
+  "order_by": "Muscle Group"
+}

@@ -1,0 +1,16 @@
+{
+  "user_email": "user@example.com",
+  "user_password": "password123",
+  "meals_per_day": 3,
+  "meals_for_days": 7,
+  "activity_level": "Moderately Active",
+  "nutritional_goal": "Maintenance",
+  "dietary_restrictions": [],
+  "meal_time_preference": "None",
+  "caloric_requirement_request": {
+    "age": 30,
+    "gender": "male",
+    "height": 175,
+    "weight": 70
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "user_email": "user@example.com",
+  "user_password": "password123",
+  "workout_types": ["Strength"],
+  "equipment_available": [
+    "Dumbbells",
+    "Barbells",
+    "Kettlebells",
+    "Resistance Bands",
+    "Bench Press",
+    "Leg Press Machine",
+    "Pull-up Bar",
+    "Smith Machine",
+    "Trap Bar",
+    "Dip Bars",
+    "Cable Machine",
+    "Lat Pulldown Machine"
+  ],
+  "muscle_groups": ["Chest", "Back", "Legs", "Shoulders", "Arms"],
+  "number_of_exercises": 8,
+  "number_of_workouts": 1,
+  "include_supersets": true,
+  "fitness_goal": "Strength Building",
+  "order_by": "Muscle Group"
+}

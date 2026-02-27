@@ -1,0 +1,459 @@
+{
+  "exercises": [
+    {
+      "name": "Jump Rope",
+      "type": "cardio",
+      "muscle_groups": ["Calves", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Jump Rope"],
+      "movement": "Jump over rope while rotating wrists to swing rope under feet, maintaining a slight bounce on balls of feet."
+    },
+    {
+      "name": "Running",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Treadmill", "Track", "Outdoor"],
+      "movement": "Move forward by alternating steps, maintaining a steady pace with proper running form and arm movement."
+    },
+    {
+      "name": "Cycling",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Stationary Bike", "Spin Bike", "Outdoor Bicycle"],
+      "movement": "Pedal in a circular motion while maintaining proper posture and engaging leg muscles throughout the movement."
+    },
+    {
+      "name": "Rowing",
+      "type": "cardio",
+      "muscle_groups": ["Back", "Arms", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Rowing Machine", "Boat"],
+      "movement": "Start with legs extended and arms forward, pull handle while bending knees and leaning back, then return to start position."
+    },
+    {
+      "name": "Swimming",
+      "type": "cardio",
+      "muscle_groups": ["Full Body", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Pool"],
+      "movement": "Move through water using coordinated arm and leg movements while maintaining proper breathing technique."
+    },
+    {
+      "name": "Stair Climbing",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Glutes", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Stairs", "Stair Climber Machine"],
+      "movement": "Step up onto stairs or machine pedals one foot at a time, maintaining upright posture and engaging leg muscles."
+    },
+    {
+      "name": "Elliptical Training",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Glutes", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Elliptical Machine"],
+      "movement": "Move feet in an elliptical motion while holding handles, maintaining upright posture and engaging core muscles."
+    },
+    {
+      "name": "High Knees",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Run in place while lifting knees high towards chest, alternating legs in a quick, rhythmic motion."
+    },
+    {
+      "name": "Burpees",
+      "type": "cardio",
+      "muscle_groups": ["Full Body", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing, drop into a squat, kick feet back into plank, perform push-up, jump feet forward, and explode upward with arms overhead."
+    },
+    {
+      "name": "Jumping Jacks",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Shoulders", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start with feet together and arms at sides, then jump feet apart while raising arms overhead, returning to start position."
+    },
+    {
+      "name": "Battle Ropes",
+      "type": "cardio",
+      "muscle_groups": ["Arms", "Shoulders", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Battle Ropes"],
+      "movement": "Hold rope ends and create alternating waves by moving arms up and down in a quick, powerful motion."
+    },
+    {
+      "name": "Mountain Climbers",
+      "type": "cardio",
+      "muscle_groups": ["Abdominals", "Legs", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in plank position and alternate bringing knees towards chest in a running motion while maintaining plank position."
+    },
+    {
+      "name": "Speed Skaters",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Glutes", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Jump side to side in a skating motion, touching opposite hand to foot while maintaining balance and speed."
+    },
+    {
+      "name": "Box Jumps",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Glutes", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Plyometric Box"],
+      "movement": "Start standing in front of box, squat down and explosively jump onto box, landing softly with both feet."
+    },
+    {
+      "name": "Sprint Intervals",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Treadmill", "Track", "Outdoor"],
+      "movement": "Run at maximum speed for short duration, followed by recovery period, repeating the cycle."
+    },
+    {
+      "name": "Shadow Boxing",
+      "type": "cardio",
+      "muscle_groups": ["Arms", "Shoulders", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Perform boxing combinations in the air, moving around and maintaining proper stance and form."
+    },
+    {
+      "name": "Speed Bag",
+      "type": "cardio",
+      "muscle_groups": ["Arms", "Shoulders", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Speed Bag"],
+      "movement": "Strike the speed bag with alternating hands in a rhythmic pattern, maintaining proper boxing stance."
+    },
+    {
+      "name": "Kettlebell Swings",
+      "type": "cardio",
+      "muscle_groups": ["Glutes", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Kettlebell"],
+      "movement": "Start with kettlebell between legs, hinge at hips and swing kettlebell forward and up to shoulder height using hip drive."
+    },
+    {
+      "name": "Agility Ladder Drills",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Agility Ladder"],
+      "movement": "Move through ladder rungs using various footwork patterns, maintaining quick feet and proper form."
+    },
+    {
+      "name": "Sled Push",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Arms", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Sled"],
+      "movement": "Push sled forward using leg drive and upper body strength, maintaining proper posture and form."
+    },
+    {
+      "name": "Side-to-Side Hops",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Jump laterally from side to side, landing softly and maintaining balance throughout the movement."
+    },
+    {
+      "name": "Jump Squats",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Glutes", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Lower into squat position, then explosively jump upward, landing softly back into squat position."
+    },
+    {
+      "name": "Bear Crawls",
+      "type": "cardio",
+      "muscle_groups": ["Abdominals", "Arms", "Legs", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Move forward on hands and feet with knees slightly bent, maintaining a low position and engaging core."
+    },
+    {
+      "name": "Turkish Get-Up",
+      "type": "cardio",
+      "muscle_groups": ["Full Body", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Kettlebell", "Dumbbell"],
+      "movement": "Start lying on back with weight overhead, then stand up through various positions while maintaining weight position."
+    },
+    {
+      "name": "Frog Jumps",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in squat position, jump forward and up, landing back in squat position with hands touching ground."
+    },
+    {
+      "name": "Lateral Bounds",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Jump laterally from one leg to the other, covering maximum distance while maintaining balance."
+    },
+    {
+      "name": "Jump Lunges",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Glutes", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start in lunge position, jump and switch legs mid-air, landing in opposite lunge position."
+    },
+    {
+      "name": "Skater Jumps",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Glutes", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Jump side to side in a skating motion, touching opposite hand to foot while maintaining balance."
+    },
+    {
+      "name": "Deck Squats",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Start standing, roll back to lying position, then roll forward and stand up in one fluid motion."
+    },
+    {
+      "name": "Tire Flips",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Arms", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Tire"],
+      "movement": "Start in squat position, grip tire and lift it up and over using leg drive and upper body strength."
+    },
+    {
+      "name": "Seal Jacks",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Shoulders", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"],
+      "movement": "Perform jumping jacks with arms moving in a clapping motion in front of body instead of overhead."
+    },
+    {
+      "name": "Squat Thrusts",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"]
+    },
+    {
+      "name": "Jump Tucks",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"]
+    },
+    {
+      "name": "Farmer's Carry",
+      "type": "cardio",
+      "muscle_groups": ["Arms", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Dumbbells", "Kettlebells"]
+    },
+    {
+      "name": "Broad Jumps",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Glutes", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"]
+    },
+    {
+      "name": "Medicine Ball Slams",
+      "type": "cardio",
+      "muscle_groups": ["Abdominals", "Arms", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Medicine Ball"]
+    },
+    {
+      "name": "Inchworms",
+      "type": "cardio",
+      "muscle_groups": ["Abdominals", "Arms", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"]
+    },
+    {
+      "name": "Crab Walks",
+      "type": "cardio",
+      "muscle_groups": ["Arms", "Abdominals", "Legs", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"]
+    },
+    {
+      "name": "Butt Kicks",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"]
+    },
+    {
+      "name": "Step-Ups",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Glutes", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Step Platform", "Bench"]
+    },
+    {
+      "name": "Lateral Shuffles",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"]
+    },
+    {
+      "name": "Jumping Knee Tucks",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"]
+    },
+    {
+      "name": "Boxing Heavy Bag",
+      "type": "cardio",
+      "muscle_groups": ["Arms", "Shoulders", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Heavy Bag", "Boxing Gloves"]
+    },
+    {
+      "name": "Jump Rope Double Unders",
+      "type": "cardio",
+      "muscle_groups": ["Calves", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Jump Rope"]
+    },
+    {
+      "name": "Hiking",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Hiking Boots", "Backpack"]
+    },
+    {
+      "name": "Row Boat Pose with Pulses",
+      "type": "cardio",
+      "muscle_groups": ["Abdominals", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["None"]
+    },
+    {
+      "name": "Sled Drag",
+      "type": "cardio",
+      "muscle_groups": ["Legs", "Abdominals", "Arms", "Cardiovascular"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["Sled", "Harness"]
+    },
+    {
+      "name": "Step Platform Step-ups",
+      "type": "cardio",
+      "muscle_groups": ["legs", "glutes", "Abdominals", "cardio"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["step platform"]
+    },
+    {
+      "name": "Step Platform High Knees",
+      "type": "cardio",
+      "muscle_groups": ["legs", "Abdominals", "cardio"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["step platform"]
+    },
+    {
+      "name": "Resistance Band Running",
+      "type": "cardio",
+      "muscle_groups": ["legs", "Abdominals", "cardio"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["resistance bands"]
+    },
+    {
+      "name": "Agility Ladder Sprint",
+      "type": "cardio",
+      "muscle_groups": ["legs", "Abdominals", "cardio", "coordination"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["agility ladder"]
+    },
+    {
+      "name": "Cone Sprints",
+      "type": "cardio",
+      "muscle_groups": ["legs", "Abdominals", "cardio"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["cones"]
+    },
+    {
+      "name": "Plyo Box Jumps",
+      "type": "cardio",
+      "muscle_groups": ["legs", "glutes", "Abdominals", "cardio"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["plyo box"]
+    }
+  ]
+}

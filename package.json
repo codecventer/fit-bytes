@@ -1,0 +1,37 @@
+{
+  "name": "fit-bytes",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "author": "Christiaan Venter",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "prune": "npm prune --dry-run",
+    "cache": "npm cache clean --force && rm -rf node_modules/ && rm -f package-lock.json && npm install && npm run prune",
+    "prettier": "npx prettier . --write",
+    "format": "npm run prettier && npx next lint",
+    "clean": "npm run cache && npm run format"
+  },
+  "dependencies": {
+    "axios": "^1.8.3",
+    "dotenv": "^16.4.7",
+    "fs": "^0.0.1-security",
+    "next": "15.2.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/node": "20.19.0",
+    "@types/react": "19.1.8",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.2.3",
+    "prettier": "^3.5.3",
+    "typescript": "5.8.3"
+  }
+}

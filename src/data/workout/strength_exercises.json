@@ -1,0 +1,419 @@
+{
+  "exercises": [
+    {
+      "name": "Barbell Squat",
+      "type": "strength",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell", "squat rack"],
+      "movement": "Start with barbell on shoulders, squat down until thighs are parallel to ground, then stand back up."
+    },
+    {
+      "name": "Bench Press",
+      "type": "strength",
+      "muscle_groups": ["chest", "shoulders", "triceps"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell", "bench"],
+      "movement": "Start lying on bench with barbell at chest level, press it up until arms are extended, then lower back down."
+    },
+    {
+      "name": "Deadlift",
+      "type": "strength",
+      "muscle_groups": ["hamstrings", "glutes", "back", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell"],
+      "movement": "Start with barbell on ground, hinge at hips and lift weight by extending hips and knees while maintaining straight back."
+    },
+    {
+      "name": "Overhead Press",
+      "type": "strength",
+      "muscle_groups": ["shoulders", "triceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell"],
+      "movement": "Start with barbell at shoulder level, press it overhead until arms are extended, then lower back down."
+    },
+    {
+      "name": "Pull-up",
+      "type": "strength",
+      "muscle_groups": ["back", "biceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["pull-up bar"],
+      "movement": "Start hanging from bar with palms facing away, pull body up until chin is over bar, then lower back down."
+    },
+    {
+      "name": "Romanian Deadlift",
+      "type": "strength",
+      "muscle_groups": ["hamstrings", "glutes", "back", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell"],
+      "movement": "Start standing with barbell at hips, hinge at hips and lower weight while keeping legs straight, then return to start."
+    },
+    {
+      "name": "Barbell Row",
+      "type": "strength",
+      "muscle_groups": ["back", "biceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell"],
+      "movement": "Start bent over with barbell hanging below, pull it to lower chest while keeping back straight, then lower back down."
+    },
+    {
+      "name": "Front Squat",
+      "type": "strength",
+      "muscle_groups": ["quadriceps", "glutes", "Abdominals", "back"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell"],
+      "movement": "Start with barbell in front rack position, squat down until thighs are parallel to ground, then stand back up."
+    },
+    {
+      "name": "Incline Bench Press",
+      "type": "strength",
+      "muscle_groups": ["chest", "shoulders", "triceps"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell", "incline bench"],
+      "movement": "Start lying on incline bench with barbell at chest level, press it up until arms are extended, then lower back down."
+    },
+    {
+      "name": "Lat Pulldown",
+      "type": "strength",
+      "muscle_groups": ["back", "biceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["cable machine"],
+      "movement": "Start seated with bar overhead, pull it down to upper chest while keeping back straight, then return to start."
+    },
+    {
+      "name": "Leg Press",
+      "type": "strength",
+      "muscle_groups": ["quadriceps", "glutes", "hamstrings"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["leg press machine"],
+      "movement": "Start with feet on platform and knees bent, press platform away until legs are extended, then return to start."
+    },
+    {
+      "name": "Military Press",
+      "type": "strength",
+      "muscle_groups": ["shoulders", "triceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell"],
+      "movement": "Start standing with barbell at shoulder level, press it overhead until arms are extended, then lower back down."
+    },
+    {
+      "name": "Bent Over Row",
+      "type": "strength",
+      "muscle_groups": ["back", "biceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["dumbbells"],
+      "movement": "Start bent over with dumbbells hanging below, pull them to waist while keeping back straight, then lower back down."
+    },
+    {
+      "name": "Hip Thrust",
+      "type": "strength",
+      "muscle_groups": ["glutes", "hamstrings", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell", "bench"],
+      "movement": "Start sitting on ground with back against bench and barbell on hips, thrust hips up until body is straight, then lower back down."
+    },
+    {
+      "name": "Chest Fly",
+      "type": "strength",
+      "muscle_groups": ["chest", "shoulders"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["dumbbells", "bench"],
+      "movement": "Start lying on bench with arms extended above chest, lower dumbbells out to sides in arc motion, then return to start."
+    },
+    {
+      "name": "Lateral Raise",
+      "type": "strength",
+      "muscle_groups": ["shoulders"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["dumbbells"],
+      "movement": "Start standing with dumbbells at sides, raise arms out to sides until parallel to ground, then lower back down."
+    },
+    {
+      "name": "Bicep Curl",
+      "type": "strength",
+      "muscle_groups": ["biceps"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["dumbbells"],
+      "movement": "Start standing with dumbbells at sides, curl them up towards shoulders, then lower back down."
+    },
+    {
+      "name": "Tricep Extension",
+      "type": "strength",
+      "muscle_groups": ["triceps"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["dumbbells"],
+      "movement": "Start with dumbbell overhead, lower it behind head, then extend arms back up to start position."
+    },
+    {
+      "name": "Leg Extension",
+      "type": "strength",
+      "muscle_groups": ["quadriceps"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["leg extension machine"],
+      "movement": "Start seated with legs under pad, extend legs until straight, then return to start position."
+    },
+    {
+      "name": "Leg Curl",
+      "type": "strength",
+      "muscle_groups": ["hamstrings"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["leg curl machine"],
+      "movement": "Start lying face down with legs under pad, curl legs up towards glutes, then return to start position."
+    },
+    {
+      "name": "Sumo Deadlift",
+      "type": "strength",
+      "muscle_groups": ["hamstrings", "glutes", "back", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell"],
+      "movement": "Start with wide stance and barbell on ground, hinge at hips and lift weight by extending hips and knees while maintaining straight back."
+    },
+    {
+      "name": "Decline Bench Press",
+      "type": "strength",
+      "muscle_groups": ["chest", "shoulders", "triceps"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell", "decline bench"],
+      "movement": "Start lying on decline bench with barbell at chest level, press it up until arms are extended, then lower back down."
+    },
+    {
+      "name": "Chin-up",
+      "type": "strength",
+      "muscle_groups": ["back", "biceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["pull-up bar"],
+      "movement": "Start hanging from bar with palms facing towards, pull body up until chin is over bar, then lower back down."
+    },
+    {
+      "name": "Good Morning",
+      "type": "strength",
+      "muscle_groups": ["hamstrings", "glutes", "back", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell"],
+      "movement": "Start standing with barbell on shoulders, hinge at hips and lower torso until parallel to ground, then return to start."
+    },
+    {
+      "name": "Seated Row",
+      "type": "strength",
+      "muscle_groups": ["back", "biceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["cable machine"],
+      "movement": "Start seated with handle in front, pull it to waist while keeping back straight, then return to start."
+    },
+    {
+      "name": "Hack Squat",
+      "type": "strength",
+      "muscle_groups": ["quadriceps", "glutes", "hamstrings"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["hack squat machine"],
+      "movement": "Start with shoulders against pad and feet on platform, squat down until thighs are parallel to ground, then stand back up."
+    },
+    {
+      "name": "Arnold Press",
+      "type": "strength",
+      "muscle_groups": ["shoulders", "triceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["dumbbells"],
+      "movement": "Start with dumbbells at shoulders, palms facing in, press up while rotating palms to face forward, then reverse motion."
+    },
+    {
+      "name": "Face Pull",
+      "type": "strength",
+      "muscle_groups": ["back", "shoulders", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["cable machine"],
+      "movement": "Start standing with rope attachment at face level, pull it towards face while separating hands, then return to start."
+    },
+    {
+      "name": "Romanian Deadlift with Dumbbells",
+      "type": "strength",
+      "muscle_groups": ["hamstrings", "glutes", "back", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["dumbbells"],
+      "movement": "Start standing with dumbbells at hips, hinge at hips and lower weight while keeping legs straight, then return to start."
+    },
+    {
+      "name": "Cable Fly",
+      "type": "strength",
+      "muscle_groups": ["chest", "shoulders"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["cable machine"],
+      "movement": "Start standing with cables at sides, bring hands together in front of chest in arc motion, then return to start."
+    },
+    {
+      "name": "Front Raise",
+      "type": "strength",
+      "muscle_groups": ["shoulders"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["dumbbells"],
+      "movement": "Start standing with dumbbells at thighs, raise arms forward until parallel to ground, then lower back down."
+    },
+    {
+      "name": "Hammer Curl",
+      "type": "strength",
+      "muscle_groups": ["biceps"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["dumbbells"]
+    },
+    {
+      "name": "Skull Crusher",
+      "type": "strength",
+      "muscle_groups": ["triceps"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["barbell", "bench"]
+    },
+    {
+      "name": "Calf Raise",
+      "type": "strength",
+      "muscle_groups": ["calves"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["calf raise machine"]
+    },
+    {
+      "name": "Trap Bar Deadlift",
+      "type": "strength",
+      "muscle_groups": ["hamstrings", "glutes", "back", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["trap bar"]
+    },
+    {
+      "name": "Close Grip Bench Press",
+      "type": "strength",
+      "muscle_groups": ["chest", "triceps", "shoulders"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell", "bench"]
+    },
+    {
+      "name": "Wide Grip Pull-up",
+      "type": "strength",
+      "muscle_groups": ["back", "biceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["pull-up bar"]
+    },
+    {
+      "name": "Romanian Deadlift with Kettlebell",
+      "type": "strength",
+      "muscle_groups": ["hamstrings", "glutes", "back", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["kettlebell"]
+    },
+    {
+      "name": "Cable Row",
+      "type": "strength",
+      "muscle_groups": ["back", "biceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["cable machine"]
+    },
+    {
+      "name": "Bulgarian Split Squat",
+      "type": "strength",
+      "muscle_groups": ["quadriceps", "glutes", "hamstrings", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["dumbbells", "bench"]
+    },
+    {
+      "name": "Dumbbell Shoulder Press",
+      "type": "strength",
+      "muscle_groups": ["shoulders", "triceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["dumbbells"]
+    },
+    {
+      "name": "Cable Pullover",
+      "type": "strength",
+      "muscle_groups": ["back", "triceps", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["cable machine"]
+    },
+    {
+      "name": "Romanian Deadlift with Cable",
+      "type": "strength",
+      "muscle_groups": ["hamstrings", "glutes", "back", "Abdominals"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["cable machine"]
+    },
+    {
+      "name": "Incline Dumbbell Fly",
+      "type": "strength",
+      "muscle_groups": ["chest", "shoulders"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["dumbbells", "incline bench"]
+    },
+    {
+      "name": "Upright Row",
+      "type": "strength",
+      "muscle_groups": ["shoulders", "traps", "biceps"],
+      "is_compound": true,
+      "can_isolate": false,
+      "equipment": ["barbell"]
+    },
+    {
+      "name": "Preacher Curl",
+      "type": "strength",
+      "muscle_groups": ["biceps"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["barbell", "preacher bench"]
+    },
+    {
+      "name": "Tricep Pushdown",
+      "type": "strength",
+      "muscle_groups": ["triceps"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["cable machine"]
+    },
+    {
+      "name": "Seated Calf Raise",
+      "type": "strength",
+      "muscle_groups": ["calves"],
+      "is_compound": false,
+      "can_isolate": true,
+      "equipment": ["seated calf raise machine"]
+    }
+  ]
+}
